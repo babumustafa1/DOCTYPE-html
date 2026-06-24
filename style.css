@@ -1,0 +1,190 @@
+body{
+    background: linear-gradient(135deg, #111827, #1F2937);
+    color: #FFFFFF;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* الهيدر */
+.header{
+    background: rgba(17,24,39,0.95);
+    padding: 25px;
+    border-bottom: 3px solid #F97316;
+    box-shadow: 0 4px 20px rgba(249,115,22,0.3);
+}
+
+.header h1{
+    color: #F97316;
+    font-size: 42px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.header a{
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.header a:hover{
+    color: #F97316;
+}
+
+/* الأقسام */
+.section{
+    background: rgba(255,255,255,0.05);
+    width: 85%;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(249,115,22,0.25);
+    box-shadow: 0 0 30px rgba(249,115,22,0.15);
+    transition: 0.3s;
+}
+
+.section:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 35px rgba(249,115,22,0.3);
+}
+
+/* الصورة الشخصية */
+.hero img{
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #F97316;
+    box-shadow: 0 0 35px rgba(249,115,22,0.7);
+    transition: 0.4s;
+}
+
+.hero img:hover{
+    transform: scale(1.05);
+}
+
+/* العناوين */
+h2{
+    color: #F97316;
+    font-size: 34px;
+}
+
+h3{
+    color: #FFFFFF;
+    opacity: 0.9;
+}
+
+/* النصوص */
+p{
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* المهارات */
+#skills li{
+    list-style: none;
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 22px;
+    background: #F97316;
+    color: #FFFFFF;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(249,115,22,0.4);
+    transition: 0.3s;
+}
+
+#skills li:hover{
+    transform: scale(1.08);
+}
+
+/* المشاريع */
+.project{
+    background: rgba(255, 0, 0, 0.04);
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 15px;
+    border-right: 4px solid #F97316;
+}
+
+.project a{
+    color: #F97316;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project a:hover{
+    text-decoration: underline;
+}
+
+/* الفورم */
+input,
+textarea{
+    width: 80%;
+    padding: 12px;
+    margin: 8px;
+    border-radius: 10px;
+    border: 1px solid #F97316;
+    background: #0F172A;
+    color: white;
+    outline: none;
+}
+
+input:focus,
+textarea:focus{
+    box-shadow: 0 0 15px rgba(249,115,22,0.4);
+}
+
+/* الزر */
+button,
+input[type="submit"]{
+    background: #F97316;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+input[type="submit"]:hover{
+    background: #FB923C;
+    transform: scale(1.05);
+}
+
+/* الاقتباس */
+blockquote{
+    background: rgba(249,115,22,0.1);
+    border-right: 5px solid #F97316;
+    padding: 15px;
+    border-radius: 12px;
+    font-style: italic;
+}
+
+/* شريط المهارات */
+#skills p{
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+progress{
+    width: 70%;
+    height: 25px;
+    accent-color: #F97316;
+}
+
+/* الفوتر */
+footer{
+    background: #0B1120;
+    color: #F97316;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 2px solid #F97316;
+}
